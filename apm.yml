@@ -1,0 +1,7 @@
+name: angular-new-app
+version: 1.0.0
+description: Guidance and scaffolding rules for creating new Angular applications with the Angular CLI.
+author: Juan Manuel Tartaglia
+license: MIT
+type: skill
+target: all
